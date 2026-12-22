@@ -29,7 +29,7 @@ To create Binance API keys:
 3. Copy the key and secret into your `.env` file.
 
 !!! tip "Use the testnet first"
-    Binance provides a free testnet with fake funds at [testnet.binance.vision](https://testnet.binance.vision). Create a separate API key/secret pair there and use them for `paper_trading` mode. In `paper_trading` the bot calls ccxt's `set_sandbox_mode(True)`, which points the exchange at its test environment, and refuses to start (exit 78) on an exchange that has none, so a paper config can never trade real funds. With ccxt 4.5.87, Binance, Bybit and OKX have one; Kraken, Coinbase and KuCoin do not. To check another exchange: `uv run python -c "import ccxt; print(ccxt.<name>().has.get('sandbox'))"` prints `True` when paper trading is possible.
+    Binance provides a free testnet with fake funds at [testnet.binance.vision](https://testnet.binance.vision). Create a separate API key/secret pair there and use them for `paper_trading` mode. In `paper_trading` the bot calls ccxt's `set_sandbox_mode(True)`, which points the exchange at its test environment, and refuses to start (exit 78) on an exchange that has none, so a paper config can never trade real funds. With ccxt 4.5.98, Binance, Bybit and OKX have one; Kraken, Coinbase and KuCoin do not. To check another exchange: `uv run python -c "import ccxt; print(ccxt.<name>().has.get('sandbox'))"` prints `True` when paper trading is possible.
 
     In paper trading on Binance, prices come from the testnet's own ticker, which ccxt's sandbox mode also switches to. Testnet prices can drift from the real market.
 
