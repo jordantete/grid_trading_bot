@@ -83,7 +83,7 @@ Every key in the file must be one this page documents. An unknown key, a misspel
 | `maker_fee` | float | No | Fee charged on liquidity-adding fills — resting grid limit orders. Defaults to `trading_fee`. |
 | `taker_fee` | float | No | Fee charged on liquidity-taking fills — the initial purchase, take-profit, stop-loss and liquidation market orders. Defaults to `trading_fee`. |
 | `post_only` | bool | No | Post grid limit orders maker-only. Defaults to `false`. |
-| `trading_mode` | string | Yes | One of `backtest`, `paper_trading`, or `live`. `paper_trading` needs an exchange with a test environment in ccxt (Binance, Bybit, OKX with ccxt 4.5.87); any other exchange is refused at start. |
+| `trading_mode` | string | Yes | One of `backtest`, `paper_trading`, or `live`. `paper_trading` needs an exchange with a test environment in ccxt (Binance, Bybit, OKX with ccxt 4.5.98); any other exchange is refused at start. |
 
 #### Maker and taker fees
 
